@@ -9,5 +9,8 @@
         <div>© {{ site.since }}–{{ site.time | date: '%Y' }} {{ site.author }} · {{ site.subtitle }}</div>
       </div>
     </footer>
+{% if page.mathjax %}
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+{% endif %}
 </body>
 </html>
